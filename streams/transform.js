@@ -5,7 +5,7 @@ import fs from "node:fs";
 import { Transform, pipeline } from "node:stream";
 import { promisify } from "node:util";
 
-const pipelineAsync = promisify(pipeline);
+const pipelineAsync = promisify(pipeline); // async/await version of pipeline
 
 // Transform 1 — raw CSV bytes → JS objects
 const csvParser = new Transform({
